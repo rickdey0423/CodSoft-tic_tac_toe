@@ -1,0 +1,38 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# C++ Compiled Files
+*.exe
+*.o
+*.obj
+*.out
+*.app
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Environment Files
+.env
+.env.local
+
+# Temporary Files
+*.tmp
+*.temp
+~*
